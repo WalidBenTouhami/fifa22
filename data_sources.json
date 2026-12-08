@@ -1,0 +1,17 @@
+{
+  "ecommerce_customer_behavior_dataset.csv": {
+    "sha256": "e6a4fedef54db9830f0fc7a008df88587b7b958c3c081be5d0e48002bdc75582",
+    "source": "https://www.kaggle.com/datasets/umuttuygurr/e-commerce-customer-behavior-and-sales-analysis-tr",
+    "redistribution": "Droits du snapshot local à établir avant diffusion."
+  },
+  "players_22_modified.csv": {
+    "sha256": "f44386412ce2742deda076b49b59d60e47a80cba7a5b19c7a05d3032452ef3a0",
+    "source": "Fichier fourni avec le TP, filiation et transformations à confirmer.",
+    "redistribution": "Droits du snapshot local à établir avant diffusion."
+  },
+  "titanic.csv": {
+    "sha256": "81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2",
+    "source": "https://github.com/mwaskom/seaborn-data/blob/master/titanic.csv",
+    "redistribution": "Droits du snapshot local à établir avant diffusion."
+  }
+}
